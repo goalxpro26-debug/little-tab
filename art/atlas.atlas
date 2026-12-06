@@ -1,0 +1,45 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/cart.png"
+}
+images {
+  image: "/art/coin.png"
+}
+images {
+  image: "/art/coin_gold.png"
+}
+images {
+  image: "/art/dish_kebab.png"
+}
+images {
+  image: "/art/dish_noodle.png"
+}
+images {
+  image: "/art/spill.png"
+}
+images {
+  image: "/art/chair_leg.png"
+}
+images {
+  image: "/art/tray.png"
+}
+images {
+  image: "/art/counter.png"
+}
+images {
+  image: "/art/diner.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/title.png"
+}

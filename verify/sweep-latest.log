@@ -1,0 +1,16 @@
+boot screen=title
+WIN  L1 coins=1945 debt=1400 dishes=6/8 stumbles=0 near=3 missionok=1 stars=3 16s
+WIN  L2 coins=2590 debt=1600 dishes=8/9 stumbles=0 near=6 missionok=1 stars=3 25s
+WIN  L3 coins=2650 debt=1800 dishes=9/10 stumbles=0 near=10 missionok=1 stars=3 23s
+WIN  L4 coins=3525 debt=2100 dishes=11/11 stumbles=0 near=5 missionok=1 stars=3 26s
+WIN  L5 coins=4550 debt=2400 dishes=11/13 stumbles=0 near=10 missionok=1 stars=3 23s
+WIN  L6 coins=4165 debt=2700 dishes=13/16 stumbles=0 near=11 missionok=1 stars=3 26s
+WIN  L7 coins=4335 debt=3000 dishes=12/15 stumbles=1 near=9 missionok=1 stars=3 33s
+WIN  L8 coins=5270 debt=3300 dishes=15/16 stumbles=0 near=8 missionok=1 stars=3 31s
+WIN  L9 coins=5725 debt=3600 dishes=17/20 stumbles=0 near=10 missionok=1 stars=3 27s
+WIN  L10 coins=6905 debt=3900 dishes=25/25 stumbles=0 near=12 missionok=1 stars=3 40s
+WIN  L11 coins=7375 debt=4200 dishes=19/23 stumbles=1 near=15 missionok=1 stars=3 34s
+WIN  L12 coins=7345 debt=4500 dishes=21/24 stumbles=0 near=18 missionok=1 stars=3 33s
+
+SWEEP: 12/12 levels won by autoplay
+page/console errors: CONSOLE: The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTT

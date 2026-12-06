@@ -1,0 +1,277 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"coins\":\"0\",\"debt\":\"0\",\"dishes\":\"0\",\"totaldish\":\"0\",\"totalcoin\":\"0\",\"stumbles\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=501"
+  },
+  {
+    "name": "GD SDK present (window.gdsdk object)",
+    "ok": true,
+    "detail": "{\"gdsdk\":\"object\",\"gdOptions\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefold\":\"object\",\"gdDefoldOnEvent\":\"function\"}"
+  },
+  {
+    "name": "GD_OPTIONS gameId is PLACEHOLDER",
+    "ok": true,
+    "detail": "gameId=PLACEHOLDER"
+  },
+  {
+    "name": "GD_DEFOLD.onEvent present",
+    "ok": true,
+    "detail": "{\"gdsdk\":\"object\",\"gdOptions\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefold\":\"object\",\"gdDefoldOnEvent\":\"function\"}"
+  },
+  {
+    "name": "SDK_READY in console logs",
+    "ok": true,
+    "detail": "logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"coins\":\"0\",\"debt\":\"0\",\"dishes\":\"0\",\"totaldish\":\"0\",\"totalcoin\":\"0\",\"stumbles\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"dist\":\"0\",\"target\":\"0\",\"coins\":\"0\",\"debt\":\"0\",\"dishes\":\"0\",\"totaldish\":\"0\",\"totalcoin\":\"0\",\"stumbles\":\"0\",\"lane\":\"0\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"7\",\"target\":\"400\",\"coins\":\"0\",\"debt\":\"1400\",\"dishes\":\"0\",\"totaldish\":\"8\",\"totalcoin\":\"19\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Deliver 6 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 1 court is 400m with coins and dishes to collect",
+    "ok": true,
+    "detail": "target=400 totalcoin=19 totaldish=8 debt=1400 lane=2"
+  },
+  {
+    "name": "court advances during the run (dist grows)",
+    "ok": true,
+    "detail": "dist=11"
+  },
+  {
+    "name": "W switches lane up (lane 2 -> 1)",
+    "ok": true,
+    "detail": "lane=1"
+  },
+  {
+    "name": "S switches lane down (lane 1 -> 2)",
+    "ok": true,
+    "detail": "lane=2"
+  },
+  {
+    "name": "Space makes the cart jump (jump height > 20)",
+    "ok": true,
+    "detail": "jump=35"
+  },
+  {
+    "name": "on-screen JUMP button jumps the cart",
+    "ok": true,
+    "detail": "jump=35"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"72\",\"target\":\"400\",\"coins\":\"215\",\"debt\":\"1400\",\"dishes\":\"1\",\"totaldish\":\"8\",\"totalcoin\":\"19\",\"stumbles\":\"0\",\"lane\":\"1\",\"jump\":\"58\",\"near\":\"1\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 6 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"jump:entry,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "coin collected by the bot (dishes >= 1, coins > 0)",
+    "ok": true,
+    "detail": "dishes=1 coins=215"
+  },
+  {
+    "name": "near-miss / stylish coins earned (near >= 1)",
+    "ok": true,
+    "detail": "near=2 coins=580"
+  },
+  {
+    "name": "level 1 won by autoplay (debt verdict, coins > debt)",
+    "ok": true,
+    "detail": "screen=win coins=1945 debt=1400 dishes=6 stumbles=0 5s"
+  },
+  {
+    "name": "level 1 score above 400",
+    "ok": true,
+    "detail": "coins=1945"
+  },
+  {
+    "name": "level 1 mission reported complete",
+    "ok": true,
+    "detail": "mission=Deliver 6 dishes missionok=1"
+  },
+  {
+    "name": "level 1 won with at least 2 stars",
+    "ok": true,
+    "detail": "stars=3 coins=1945"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2",
+    "ok": true,
+    "detail": "level=2 totaldish=9"
+  },
+  {
+    "name": "MENU returns to title (from level 2)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"15\",\"target\":\"455\",\"coins\":\"0\",\"debt\":\"1600\",\"dishes\":\"0\",\"totaldish\":\"9\",\"totalcoin\":\"21\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Earn 1600 coins or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 12 loads for the lose test",
+    "ok": true,
+    "detail": "level=12 target=1005 totaldish=24"
+  },
+  {
+    "name": "X latches the bot hold (hold=1)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"22\",\"target\":\"1005\",\"coins\":\"0\",\"debt\":\"4500\",\"dishes\":\"0\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"1\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hold:true\"}"
+  },
+  {
+    "name": "cart drops to lane 3 before the hold run",
+    "ok": true,
+    "detail": "lane=3"
+  },
+  {
+    "name": "lose path: debt verdict fails the level (coins < debt, stumbles >= 1)",
+    "ok": true,
+    "detail": "screen=lose coins=615 debt=4500 stumbles=3 dishes=3"
+  },
+  {
+    "name": "pinned run falls far short of the debt (debt >> coins)",
+    "ok": true,
+    "detail": "debt=4500 coins=615"
+  },
+  {
+    "name": "TRY AGAIN restarts level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"473\",\"target\":\"1005\",\"coins\":\"3555\",\"debt\":\"4500\",\"dishes\":\"8\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"3\",\"jump\":\"94\",\"near\":\"7\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "MENU returns to title (after lose test)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"516\",\"target\":\"1005\",\"coins\":\"3770\",\"debt\":\"4500\",\"dishes\":\"9\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"1\",\"jump\":\"65\",\"near\":\"8\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"1\",\"dist\":\"516\",\"target\":\"1005\",\"coins\":\"3770\",\"debt\":\"4500\",\"dishes\":\"9\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"1\",\"jump\":\"65\",\"near\":\"8\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"dist\":\"8\",\"target\":\"320\",\"coins\":\"0\",\"debt\":\"750\",\"dishes\":\"0\",\"totaldish\":\"6\",\"totalcoin\":\"15\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Deliver 7 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless court 1 won by autoplay",
+    "ok": true,
+    "detail": "coins=2180 debt=750 wave=1"
+  },
+  {
+    "name": "NEXT COURT starts endless court 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"6\",\"target\":\"340\",\"coins\":\"0\",\"debt\":\"900\",\"dishes\":\"0\",\"totaldish\":\"7\",\"totalcoin\":\"16\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Finish with no stumbles\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"9\",\"target\":\"340\",\"coins\":\"0\",\"debt\":\"900\",\"dishes\":\"0\",\"totaldish\":\"7\",\"totalcoin\":\"16\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Finish with no stumbles\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "X latches the bot hold in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"dist\":\"20\",\"target\":\"340\",\"coins\":\"0\",\"debt\":\"900\",\"dishes\":\"0\",\"totaldish\":\"7\",\"totalcoin\":\"16\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"0\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"hold\":\"1\",\"mission\":\"Finish with no stumbles\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hold:true\"}"
+  },
+  {
+    "name": "endless run ends after 3 stumbles (run-over panel)",
+    "ok": true,
+    "detail": "screen=lose stumbles=3 endp=-"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"6\",\"dist\":\"408\",\"target\":\"420\",\"coins\":\"1560\",\"debt\":\"1500\",\"dishes\":\"4\",\"totaldish\":\"6\",\"totalcoin\":\"23\",\"stumbles\":\"3\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"4\",\"slow\":\"1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Earn 1500 coins or more\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"miss\"}"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays",
+    "ok": true,
+    "detail": "level=5 target=620 mission=Earn 2400 coins or more"
+  },
+  {
+    "name": "level 5 won by autoplay",
+    "ok": true,
+    "detail": "coins=4400 debt=2400 dishes=11 stumbles=0"
+  },
+  {
+    "name": "win panel LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"620\",\"target\":\"620\",\"coins\":\"4400\",\"debt\":\"2400\",\"dishes\":\"11\",\"totaldish\":\"13\",\"totalcoin\":\"31\",\"stumbles\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Earn 2400 coins or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:8,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"620\",\"target\":\"620\",\"coins\":\"4400\",\"debt\":\"2400\",\"dishes\":\"11\",\"totaldish\":\"13\",\"totalcoin\":\"31\",\"stumbles\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Earn 2400 coins or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before level 8 test",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"620\",\"target\":\"620\",\"coins\":\"4400\",\"debt\":\"2400\",\"dishes\":\"11\",\"totaldish\":\"13\",\"totalcoin\":\"31\",\"stumbles\":\"0\",\"lane\":\"3\",\"jump\":\"0\",\"near\":\"10\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"hold\":\"0\",\"mission\":\"Earn 2400 coins or more\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 8 loads and plays",
+    "ok": true,
+    "detail": "level=8 target=785"
+  },
+  {
+    "name": "manual lane switch works on level 8 (bot off)",
+    "ok": true,
+    "detail": "lane 2 -> 1"
+  },
+  {
+    "name": "U unlock: level 12 loads and plays",
+    "ok": true,
+    "detail": "level=12 target=1005 mission=Deliver 18 dishes"
+  },
+  {
+    "name": "autoplay on before level 12",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"188\",\"target\":\"1005\",\"coins\":\"1195\",\"debt\":\"4500\",\"dishes\":\"4\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"2\",\"jump\":\"0\",\"near\":\"3\",\"slow\":\"1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"0\",\"stars\":\"0\",\"over\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:12,ovl:nil\"}"
+  },
+  {
+    "name": "level 12 won by autoplay",
+    "ok": true,
+    "detail": "coins=7270 debt=4500 dishes=21 stumbles=0 near=18"
+  },
+  {
+    "name": "win panel LEVELS opens level select (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"1005\",\"target\":\"1005\",\"coins\":\"7270\",\"debt\":\"4500\",\"dishes\":\"21\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"18\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:7,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"6\",\"dist\":\"1005\",\"target\":\"1005\",\"coins\":\"7270\",\"debt\":\"4500\",\"dishes\":\"21\",\"totaldish\":\"24\",\"totalcoin\":\"64\",\"stumbles\":\"0\",\"lane\":\"1\",\"jump\":\"0\",\"near\":\"18\",\"slow\":\"0\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"hold\":\"0\",\"mission\":\"Deliver 18 dishes\",\"missionok\":\"1\",\"stars\":\"3\",\"over\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "no page/console errors (excluding GD SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]
