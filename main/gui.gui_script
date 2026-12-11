@@ -218,6 +218,7 @@ end
 -- ---------------------------------------------------------------- screens --
 
 local function show_title(self, data)
+  self.unlocked = data.unlocked or self.unlocked or 1
   self.screen = "title"
   self.phase = "title"
   self.paused = false
@@ -260,6 +261,7 @@ local function show_title(self, data)
 end
 
 local function show_levels(self, data)
+  self.unlocked = data.unlocked or self.unlocked or 1
   self.screen = "levels"
   self.phase = "levels"
   clear_all(self)
@@ -826,6 +828,7 @@ local function report_state(self)
       "|stars=" .. (m and (m.stars or 0) or 0) ..
       "|over=" .. (self.over and 1 or 0) ..
       "|ovl=" .. (self.overlay_up and 1 or 0) ..
+      "|unlocked=" .. (self.unlocked or 1) ..
       "|endp=" .. (self.end_pending or "-") ..
       "|dbg=" .. (self.dbg or "") .. "'")
   end

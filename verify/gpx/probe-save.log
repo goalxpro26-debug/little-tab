@@ -1,0 +1,6 @@
+boot1 {"screen":"title","level":"0","endless":"0","wave":"0","dist":"0","target":"0","coins":"0","debt":"0","dishes":"0","totaldish":"0","totalcoin":"0","stumbles":"0","lane":"0","jump":"0","near":"0","slow":"0","paused":"0","muted":"0","auto":"0","hold":"0","mission":"","missionok":"0","stars":"0","over":"0","ovl":"0","unlocked":"1","endp":"-","dbg":""}
+after m attempt 0 muted 1
+waiting 20s for IDBFS sync...
+indexedDB databases: /data:21 stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.little_tab","/data/.little_tab/little_tab.save"]
+boot2 after reload muted= 1 {"screen":"title","level":"0","endless":"0","wave":"0","dist":"0","target":"0","coins":"0","debt":"0","dishes":"0","totaldish":"0","totalcoin":"0","stumbles":"0","lane":"0","jump":"0","near":"0","slow":"0","paused":"0","muted":"1","auto":"0","hold":"0","mission":"","missionok":"0","stars":"0","over":"0","ovl":"0","unlocked":"1","endp":"-","dbg":""}
+PROBE PASS save persisted

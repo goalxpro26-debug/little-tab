@@ -1,0 +1,15 @@
+boot screen=title
+WIN  L1 coins=1945 debt=1400 dishes=6/8 stumbles=0 near=3 missionok=1 stars=3 10s
+WIN  L2 coins=2590 debt=1600 dishes=8/9 stumbles=0 near=6 missionok=1 stars=3 13s
+WIN  L3 coins=2700 debt=1800 dishes=9/10 stumbles=0 near=10 missionok=1 stars=3 13s
+WIN  L4 coins=3525 debt=2100 dishes=11/11 stumbles=0 near=5 missionok=1 stars=3 15s
+WIN  L5 coins=4550 debt=2400 dishes=11/13 stumbles=0 near=10 missionok=1 stars=3 22s
+WIN  L6 coins=4090 debt=2700 dishes=12/16 stumbles=0 near=11 missionok=1 stars=3 19s
+WIN  L7 coins=4435 debt=3000 dishes=13/15 stumbles=1 near=9 missionok=1 stars=3 18s
+WIN  L8 coins=5205 debt=3300 dishes=15/16 stumbles=1 near=7 missionok=1 stars=3 19s
+WIN  L9 coins=5800 debt=3600 dishes=18/20 stumbles=0 near=10 missionok=1 stars=3 18s
+WIN  L10 coins=7055 debt=3900 dishes=25/25 stumbles=0 near=12 missionok=1 stars=3 16s
+WIN  L11 coins=7360 debt=4200 dishes=19/23 stumbles=1 near=14 missionok=1 stars=3 20s
+WIN  L12 coins=7245 debt=4500 dishes=21/24 stumbles=0 near=18 missionok=1 stars=3 18s
+
+SWEEP: 12/12 levels won by autoplay
